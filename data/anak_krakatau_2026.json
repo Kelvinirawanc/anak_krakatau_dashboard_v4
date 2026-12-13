@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "last_updated": "2026-12-12T12:40:04+00:00",
+        "last_updated": "2026-12-13T10:29:15+00:00",
         "last_updated_display": "05 October 2026, refresh run",
         "data_as_of": "05 October 2026",
         "latest_official_status_date": "21 September 2026, 18:30 WIB",
@@ -215,7 +215,7 @@
             "description": "Latest official activity evaluation; status was lowered from Level III (Siaga) to Level II (Waspada).",
             "date": "22 September 2026",
             "url": "https://www.esdm.go.id/id/media-center/arsip-berita/aktivitas-anak-krakatau-menurun-badan-geologi-turunkan-status-dari-siaga-menjadi-waspada",
-            "fetch_status": "UNAVAILABLE",
+            "fetch_status": "OK",
             "reference_type": "fixed_reference",
             "source_status": "official_reference"
         },
